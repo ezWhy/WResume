@@ -1,0 +1,51 @@
+WResume v1.0.0 — Changelog
+================================================================================
+
+# English
+
+## v1.0.0 (Initial Public Release — Portable Edition)
+
+### Added
+- Read-only Codex Desktop quota monitor showing remaining 5-hour and weekly quota percentages, reset times, and live countdowns.
+- Automatic continuation for conversations stopped by a Codex usage limit, sent once after valid quota recovery is verified.
+- Two monitoring modes with an instant two-way switch:
+  - Manual mode (default): monitors only the conversations you choose.
+  - Automatic mode: monitors eligible conversations automatically, with per-conversation exclusions.
+- High/Normal priority ordering so important conversations resume first, one at a time, with post-send verification.
+- Customizable default Resume Prompt in Settings and optional per-conversation custom prompts.
+- Activity Log with All / Resume / Warnings / Errors filters, sanitized export (TXT/CSV), Clear Log (preserving anti-duplicate protection), and 30-day automatic cleanup.
+- Windows System Tray integration (Open, Refresh, Start/Pause Monitoring, Start with Windows, Exit), Close-to-Tray, single-instance protection, and anti-spam notifications.
+- Bilingual interface (Vietnamese / English) and Light / Dark / System themes.
+- Safe Preview Mode launcher (`WResume_SafeMode.cmd`) for read-only testing without sending prompts.
+
+### Known Issues & Limitations
+- Windows 11: this version has been tested on Windows 10 (64-bit) and has not yet been tested on Windows 11.
+- Unsigned build: WResume v1.0.0 is currently unsigned, so Windows SmartScreen may show a warning on first launch.
+- Codex version compatibility: verified with Codex Desktop 26.1120.6357.0 (codex-cli 0.171.0-alpha.13.2). If Codex updates to an unverified version, WResume pauses automatic resume while keeping read-only quota viewing active.
+- Unloaded conversations after restarting Codex Desktop cannot be resumed automatically until reopened in Codex Desktop.
+- Post-fix natural quota-cycle verification for long-running tasks is still being observed in real usage (built-in anti-duplicate and read-only reconciliation safeguards remain active).
+
+
+# Tiếng Việt
+
+## v1.0.0 (Bản phát hành công khai đầu tiên — Bản Portable)
+
+### Mới
+- Theo dõi quota Codex Desktop ở chế độ chỉ đọc: hiển thị phần trăm quota 5 giờ và quota tuần còn lại, thời điểm reset và đếm ngược trực tiếp.
+- Tự động gửi câu lệnh tiếp tục đúng hội thoại bị dừng do hết quota sau khi xác nhận quota đã phục hồi hợp lệ.
+- Hai chế độ theo dõi chuyển nhanh bằng công tắc gạt:
+  - Thủ công (mặc định): chỉ theo dõi những hội thoại bạn chủ động chọn.
+  - Tự động: theo dõi các hội thoại đủ điều kiện, cho phép loại trừ từng hội thoại.
+- Sắp xếp ưu tiên Cao / Bình thường, gửi lần lượt từng hội thoại và xác minh sau khi gửi.
+- Tùy chỉnh câu lệnh tiếp tục mặc định trong Cài đặt và câu lệnh riêng cho từng hội thoại.
+- Nhật ký hoạt động với bộ lọc Tất cả / Tiếp tục / Cảnh báo / Lỗi, xuất file (TXT/CSV), xóa nhật ký (không ảnh hưởng cơ chế chống gửi trùng) và tự dọn sau 30 ngày.
+- Chạy gọn dưới khay hệ thống Windows (System Tray), thu nhỏ khi bấm X, chống mở trùng cửa sổ, tùy chọn Khởi động cùng Windows và thông báo chống spam.
+- Hỗ trợ Tiếng Việt / Tiếng Anh và giao diện Sáng / Tối / Theo hệ thống.
+- Kèm chế độ xem thử an toàn (`WResume_SafeMode.cmd`) chỉ đọc dữ liệu, khóa toàn bộ thao tác gửi lệnh.
+
+### Giới hạn cần biết
+- Windows 11: bản này đã được kiểm thử trên Windows 10 (64-bit), chưa được kiểm thử trên Windows 11.
+- Chưa ký chữ ký số: Windows SmartScreen có thể hiển thị cảnh báo ở lần chạy đầu tiên.
+- Tương thích phiên bản Codex: đã xác minh với Codex Desktop 26.1120.6357.0 (codex-cli 0.171.0-alpha.13.2). Khi Codex cập nhật phiên bản chưa xác minh, WResume sẽ tự tạm dừng gửi lệnh để đảm bảo an toàn và vẫn cho xem quota bình thường.
+- Hội thoại chưa được mở lại trong Codex Desktop sau khi khởi động lại Codex sẽ không tự tiếp tục cho tới khi bạn mở lại hội thoại đó.
+- Chu kỳ tự động tiếp tục sau đợt chỉnh sửa xác minh tác vụ chạy dài vẫn đang tiếp tục được theo dõi thực tế (cơ chế chống gửi trùng và đối soát chỉ đọc luôn bật).

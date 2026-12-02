@@ -1,0 +1,42 @@
+WResume v1.0.0 — End-User License Terms (Summary)
+================================================================================
+
+1. Product & Publisher
+   WResume is a free, closed-source Windows desktop utility published by ezWhy
+   (https://app.ezwhy.com/, support: admin@ezwhy.com).
+   WResume is an independent utility and is NOT affiliated with, endorsed by,
+   or an official product of OpenAI.
+
+2. Permitted Use
+   You may download, extract, and use WResume v1.0.0 free of charge for
+   personal or commercial work on Windows computers you control. You may not
+   sell WResume, redistribute modified builds claiming to be official ezWhy
+   releases, or remove required third-party license notices.
+
+3. Third-Party & LGPLv3 Rights Preserved
+   Nothing in these terms restricts rights granted to you by third-party open
+   source licenses, including your right under LGPL-3.0-only to replace or
+   relink the dynamically loaded Qt 6 / PySide6 / shiboken6 libraries bundled
+   in this portable folder (see third_party\THIRD_PARTY_NOTICES.txt).
+
+4. Local Data & Network Behavior
+   - WResume stores its own settings, watch list, anti-duplicate ledger, and
+     activity log locally under %APPDATA%\ezWhy\WResume\.
+   - WResume does not collect telemetry, analytics, or credentials, and makes
+     no independent network requests to ezWhy servers in v1.0.0.
+   - To check quota and resume an authorized conversation, WResume invokes your
+     locally installed, officially signed OpenAI Codex binary (codex.exe) using
+     your existing Codex Desktop session.
+
+5. No Warranty & Unsigned Build Notice
+   WResume v1.0.0 is currently unsigned (NotSigned); Windows SmartScreen may
+   display a security or reputation prompt on first launch. WResume is provided
+   "AS IS" without warranty of any kind. You are responsible for reviewing
+   which conversations you authorize WResume to monitor and resume.
+
+6. Official Legal & Support Policies
+   - Legal overview: https://app.ezwhy.com/legal/
+   - Privacy Policy: https://app.ezwhy.com/privacy-policy/
+   - Terms of Use:   https://app.ezwhy.com/terms-of-use/
+   - EULA:           https://app.ezwhy.com/end-user-license-agreement-eula/
+   - Support Policy: https://app.ezwhy.com/limited-support-and-warranty-policy/

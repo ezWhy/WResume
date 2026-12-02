@@ -1,0 +1,41 @@
+WResume v1.0.0 — Điều khoản sử dụng (Tóm tắt)
+================================================================================
+
+1. Sản phẩm & Nhà phát hành
+   WResume là ứng dụng desktop Windows miễn phí, mã nguồn đóng do ezWhy phát
+   hành (https://app.ezwhy.com/, hỗ trợ: admin@ezwhy.com).
+   WResume là công cụ độc lập, KHÔNG thuộc OpenAI và KHÔNG phải sản phẩm chính
+   thức của OpenAI.
+
+2. Quyền sử dụng
+   Bạn được tải, giải nén và sử dụng WResume v1.0.0 miễn phí cho công việc cá
+   nhân hoặc thương mại trên máy Windows của bạn. Không bán lại WResume, không
+   phân phối bản chỉnh sửa dưới danh nghĩa bản phát hành chính thức của ezWhy,
+   và không xóa các tệp thông báo bản quyền bên thứ ba đi kèm.
+
+3. Bảo toàn quyền LGPLv3 và thư viện bên thứ ba
+   Các điều khoản này không giới hạn quyền mà giấy phép mã nguồn mở bên thứ ba
+   cấp cho bạn, bao gồm quyền thay thế/liên kết lại các thư viện động Qt 6 /
+   PySide6 / shiboken6 theo giấy phép LGPL-3.0-only nằm trong thư mục giải nén
+   (xem third_party\THIRD_PARTY_NOTICES.txt).
+
+4. Dữ liệu cục bộ & kết nối mạng
+   - WResume lưu cấu hình, danh sách theo dõi, nhật ký chống gửi trùng và nhật
+     ký hoạt động ngay trên máy bạn tại %APPDATA%\ezWhy\WResume\.
+   - WResume không thu thập telemetry, không đọc mật khẩu/token và không gửi
+     dữ liệu về máy chủ ezWhy trong phiên bản v1.0.0.
+   - Để kiểm tra quota và tiếp tục hội thoại bạn cho phép, WResume chỉ gọi tệp
+     codex.exe chính thức đã ký của Codex Desktop trên máy bạn.
+
+5. Giới hạn bảo hành & bản dựng chưa ký số
+   WResume v1.0.0 hiện chưa ký chữ ký số (NotSigned), nên Windows SmartScreen
+   có thể hiển thị cảnh báo ở lần chạy đầu tiên. Ứng dụng được cung cấp theo
+   nguyên trạng ("AS IS"), không kèm cam kết bảo hành tuyệt đối. Bạn tự quyết
+   định những hội thoại nào được phép theo dõi và tự động tiếp tục.
+
+6. Trang chính sách & hỗ trợ chính thức
+   - Tổng quan pháp lý: https://app.ezwhy.com/vi/chinh-sach/
+   - Bảo mật:           https://app.ezwhy.com/vi/chinh-sach-bao-mat/
+   - Điều khoản:        https://app.ezwhy.com/vi/dieu-khoan-su-dung/
+   - EULA:              https://app.ezwhy.com/vi/thoa-thuan-cap-phep-nguoi-dung-cuoi-eula/
+   - Hỗ trợ & bảo hành: https://app.ezwhy.com/vi/chinh-sach-ho-tro-va-bao-hanh-gioi-han/

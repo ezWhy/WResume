@@ -1,0 +1,74 @@
+WResume v1.0.0 — Third-Party Software & License Notices
+================================================================================
+
+WResume is a freeware desktop utility published by ezWhy (https://app.ezwhy.com/).
+WResume is an independent tool and is NOT affiliated with, endorsed by, or an
+official product of OpenAI. "OpenAI" and "Codex" are trademarks of their
+respective owners.
+
+1. Qt 6 / PySide6 / shiboken6 (6.12.0) — LGPL-3.0-only
+--------------------------------------------------------------------------------
+WResume uses PySide6 6.12.0, PySide6-Essentials 6.12.0, PySide6-Addons 6.12.0,
+and shiboken6 6.12.0 under the GNU Lesser General Public License version 3
+(LGPL-3.0-only), as declared by the official PyPI distributions.
+
+- Full license texts included in this folder:
+  - LGPL-3.0-only.txt
+  - GPL-3.0-only.txt
+  - pyside6-6.12.0-license-metadata.txt
+  - shiboken6-6.12.0-license-metadata.txt
+- Dynamic linking & user replacement rights (LGPLv3 Section 4):
+  The Qt 6, PySide6, and shiboken6 runtime libraries (Qt6Core.dll, Qt6Gui.dll,
+  Qt6Widgets.dll, Qt6Svg.dll, Qt6Network.dll, Qt6Pdf.dll, pyside6.abi3.dll,
+  shiboken6.abi3.dll, PySide6\*.pyd, shiboken6\Shiboken.pyd, and Qt plugins
+  under PySide6\qt-plugins\) remain separate, dynamically loaded files inside
+  the extracted WResume portable folder. WResume does not modify these libraries
+  and does not restrict your rights under LGPLv3 to replace or relink compatible
+  modified versions of these libraries or debug such modifications.
+- Corresponding upstream source locations (v6.12.0):
+  - Qt Base:         https://code.qt.io/cgit/qt/qtbase.git/tree/?h=v6.12.0
+  - Qt SVG:          https://code.qt.io/cgit/qt/qtsvg.git/tree/?h=v6.12.0
+  - Qt ImageFormats: https://code.qt.io/cgit/qt/qtimageformats.git/tree/?h=v6.12.0
+  - PySide6/Shiboken:https://code.qt.io/cgit/pyside/pyside-setup.git/tree/?h=v6.12.0
+  - Official Qt OSS: https://www.qt.io/download-qt-installer-oss
+
+2. CPython 3.12.10 & Bundled Standard Library Runtime Components
+--------------------------------------------------------------------------------
+- Python 3.12.10 is distributed under the Python Software Foundation License v2
+  (see Python-3.12.10-LICENSE.txt).
+- Bundled CPython runtime libraries include:
+  - OpenSSL 3 (libcrypto-3.dll, libssl-3.dll) — Apache License 2.0
+  - libffi (libffi-8.dll) — MIT License
+  - SQLite (sqlite3.dll) — Public Domain (https://www.sqlite.org/copyright.html)
+- Official CPython 3.12.10 source:
+  https://www.python.org/downloads/release/python-31210/
+
+3. Nuitka 4.4.1 Runtime Support & GCC Runtime Exception
+--------------------------------------------------------------------------------
+- WResume.exe was compiled using Nuitka 4.4.1 and WinLibs MinGW64 GCC 15.2.0.
+  Neither compiler is distributed with WResume.
+- Nuitka compiled output relies on the Nuitka Runtime Library Exception v1.0
+  (see nuitka-LICENSE-RUNTIME.txt and nuitka-NOTICE.txt).
+- GCC compiled output relies on the GCC Runtime Library Exception v3.1.
+
+4. Microsoft Visual C++ Runtime DLLs
+--------------------------------------------------------------------------------
+- Unmodified Microsoft Visual C++ redistributable runtime DLLs (msvcp140*.dll,
+  vcruntime140*.dll) bundled with Python/PySide6 are subject to Microsoft's
+  Visual C++ runtime license terms:
+  https://visualstudio.microsoft.com/license-terms/vs2022-cruntime/
+- Inclusion of these runtime DLLs does not imply Microsoft endorsement or code
+  signing verification.
+
+5. First-Party Components & Clean-Room Provenance
+--------------------------------------------------------------------------------
+- WResume application code and ezWhy WShared 0.2.0 utilities are proprietary
+  closed-source software Copyright (c) 2026 ezWhy.
+- During early architectural research, public community projects
+  (songyb111-gachon/codex-auto-resume-windows and progressrdx/codex-auto-resume,
+  both MIT licensed) were inspected read-only. WResume v1.0.0 was implemented
+  clean-room from scratch using official signed local codex.exe interfaces; no
+  source code was copied from those repositories.
+
+Public redistribution of WResume must retain this third_party\ notice folder
+and the separate LGPLv3 shared libraries unmodified.
